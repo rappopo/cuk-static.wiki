@@ -4,7 +4,7 @@ Public folder can be accessed using this url:
 
 > `http://<domain>[:port]/<mount-point>/<path/subpath/your.file>`
 
-By default, `mount-point` is set to `assets`. If you want to change it to something else, do these steps:
+By default, `mount-point` is set to `assets`. To change it to something else:
 
 - Go to your data directory. Usually it is `<app-dir>/data`
 - `mkdir -p config/static.json`

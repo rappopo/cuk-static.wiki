@@ -4,3 +4,4 @@ Table of Contents:
 - [Favicon](Favicon)
 - [Public Folder](Public-Folder)
 - [Resource File](Resource-File)
+- [Extending an Existing Resource](Extending-an-Existing-Resource)

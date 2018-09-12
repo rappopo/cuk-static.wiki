@@ -21,6 +21,5 @@ To change it to suite your app, do these:
 - `mkdir -p config/static.json`
 - Copy the above config and change it to suite your need
 - `mount` serve as common mount point of all your public folders
-- `disabled` to temporary disable some of available mount points. E.g: `/assets/images` will disable all static urls start with `/assets/images`
-
+- `disabled` to temporary disable some of available **mount points**
 

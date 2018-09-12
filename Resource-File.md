@@ -19,11 +19,11 @@ Those will be mounted like the following:
 <app-dir>/myscripts/*                => http://<domain>:<port>/assets/scripts/*
 ```
 
-You can put as values:
+You can put these as values:
 
 - Path relative to app directory
 - Absolute path
-- `adir:` translated as path relative to app directory
-- `ddir:` translated as path relative to data directory
-- `pdir:` translated as path relative to current package directory (only use inside a CUK package)
+- `adir:` translated as path relative to the app directory
+- `ddir:` translated as path relative to the data directory
+- `pdir:` translated as path relative to the root of your package directory (use ONLY if you write a CUK package)
 

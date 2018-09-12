@@ -1,4 +1,4 @@
-What if you want to make certain folders inside your app as public folders too? Of course you can copy those to the default public folder (`<app-dir>/cuks/static/public`). But that isn't pretty. And dumb.
+What if you want to make certain folders inside your app as public folders too? Of course you can copy those to the default public folder (`<app-dir>/cuks/static/public`). But that isn't pretty. And uncool.
 
 The smart way doing this is by using what I called resource file.
 

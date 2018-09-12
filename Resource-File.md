@@ -11,4 +11,19 @@ Basically, resource file is just a json file with the keys as mount points and i
   ...
 }
 ```
- 
+
+Those will be mounted like the following:
+
+```
+<app-dir>/node_modules/jquery/dist/* => http://<domain>:<port>/assets/jquery/*
+<app-dir>/myscripts/*                => http://<domain>:<port>/assets/scripts/*
+```
+
+You can put as values:
+
+- Path relative to app directory
+- Absolute path
+- `adir:` translated as path relative to app directory
+- `ddir:` translated as path relative to data directory
+- `pdir:` translated as path relative to current package directory (only use inside a CUK package)
+
